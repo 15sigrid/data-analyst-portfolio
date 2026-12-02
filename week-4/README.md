@@ -41,7 +41,7 @@ Tegin kokku 10 päringut:
 - `week4_roll_a_muugi_koondandmed.sql`
 
 ## Tiimi ühine töö
-Link lisatakse, kui tiimi koondslaid on valmis.
+[Tiimi koondslaid – UrbanStyle juhatuse koondaruanne (Google Slides)](https://docs.google.com/presentation/d/1YkMrbr_aHex9dxeDiMldX2Ad01wRYJSndMyFpmRTV18/edit?usp=sharing)
 
 ## AI kasutamine
 Kasutasin Claude'i päringute vigade leidmiseks ja mõistete selgitamiseks:
