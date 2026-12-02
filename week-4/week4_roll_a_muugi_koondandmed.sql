@@ -58,6 +58,14 @@ WHERE sale_date >= '2024-12-31' AND sale_date < '2025-01-01';
 -- (nt < '2025-01-01'), mitte <= viimane päev ('2024-12-31').
 -- sale_date sisaldab ka kellaaega ja <= võtaks sisse ainult 31.12 kell 00:00.
 
+-- Kontroll: 2024 tellimuste arv ja keskmine tellimus (slaidi jaoks)
+SELECT
+  COUNT(*) AS tellimusi,                          -- ridade arv = tellimuste arv
+  ROUND(AVG(total_price), 2) AS keskmine_tellimus -- keskmine müügisumma
+FROM sales
+WHERE sale_date >= '2024-01-01' AND sale_date < '2025-01-01';
+-- Tulemus: 5 137 tellimust, keskmine tellimus 286,23 €.
+
 -- SAMM 2: Müük kategooriate kaupa
         -- Ühenda sales ja products
         -- GROUP BY category
@@ -183,6 +191,7 @@ ORDER BY kuu;
 -- Tulemus: 12 rida (jaan–dets 2024). Jaanuaril on nüüd võrdlus olemas:
 -- detsember 2023 käive 129 104.59 €, jaanuari muutus -43 485.94 €.
 -- Leid: dets → jaan langus on mõlemal aastal (2024: -43 486 €, 2025: -71 206 €),
+-- (2025 number: Samm 3 juhendi mall ilma lõpukuupäevata, 21 rida)
 -- seega on tegemist tõenäoliselt hooajalise mustriga (jõulumüük, siis langus).
 
 -- AI õpetus.
@@ -233,13 +242,8 @@ SELECT ROUND(41518.69 / 129104.59 * 100, 1);
 -- GT_Roll A: Kokkuvõte
 -- =============================================
 -- SAMM 4: Kokkuvõte
--- UrbanStyle'i 2024. aasta müük (1 470 358 €) järgis jaemüügile tavapärast
--- hooajalist mustrit: tõus kevadel, stabiilne suvi (keskmiselt üle 140 000 € kuus),
--- kõikuv sügis ja aasta tipp detsembris.
--- Parim kuu oli detsember 170 623 € (+54,3% novembrist), halvim jaanuar 85 619 €
--- (-33,7% detsembrist).
+-- UrbanStyle'i 2024. aasta müük (1 470 358 €) järgis jaemüügile tavapärast hooajalist mustrit: tõus kevadel, stabiilne suvi (keskmiselt üle 140 000 € kuus), kõikuv sügis ja aasta tipp detsembris.
+-- Parim kuu oli detsember 170 623 € (+54,3% novembrist), halvim jaanuar 85 619 € (-33,7% 23'aasta detsembrist).
 -- Detsembri müük kasvas aastaga 32% (+41 519 €), mis viitab ettevõtte kasvule.
--- Vaatamata Black Fridayle langes novembri müük 13%; kampaaniate mõju hindamiseks
--- on vaja promotions-tabeli andmeid.
--- Kristi võiks juhatusele öelda: müük kasvab, suurima käibe toovad meeste riided
--- ja jalanõud ning jaanuari ja septembri langused on tõenäoliselt hooajalised.
+-- Vaatamata Black Fridayle langes novembri müük 13%; kampaaniate mõju hindamiseks on vaja promotions-tabeli andmeid.
+-- Kristi võiks juhatusele öelda: müük kasvab, suurima käibe toovad meeste riided ja jalanõud ning jaanuari ja septembri langused on tõenäoliselt hooajalised.
