@@ -130,6 +130,7 @@ HAVING SUM(s.total_price) >= 300000;
 -- jalanõud - 379 576.38 € - keskmine hind 219.59 €
 -- meeste_riided - 389 738.54 € - keskmine hind 188.99 €
 -- naiste_riided - 342 064.71 € - keskmine hind 198.78 €
+-- TOP 3 kategooriat kokku 1 111 380 € = 75,6% 2024 käibest
 
 -- AI õpetus.
 -- Üks küsimus, mida enne HAVING-ut endalt küsida:

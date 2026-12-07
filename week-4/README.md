@@ -37,6 +37,8 @@ Tegin kokku 10 päringut:
 | aksessuaarid | 62 | 202 239 € | 126,29 € |
 | laste riided | 68 | 156 740 € | 85,45 € |
 
+-  TOP 3 kategooriat 2024: meeste riided 389 739 €, jalanõud 379 576 €, naiste riided 342 065 € – kokku ~76% käibest.
+
 ## Fail
 - `week4_roll_a_muugi_koondandmed.sql`
 
