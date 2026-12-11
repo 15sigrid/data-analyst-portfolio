@@ -13,7 +13,7 @@ Anna küsimus: **„Kas turundus töötab?“** – millised müügikanalid toov
 
 ## Dashboard
 
-![Marketing dashboard](urbanstyle_week5_dashboard_sigrid.png)
+![Marketing dashboard](urbanstyle_week5_dashboard_sigrid.jpg)
 
 **Müügiperiood:** 01.01.2023 – 28.02.2025
 
@@ -66,5 +66,5 @@ Kasutasin Claude'i SQL-päringute vigade leidmiseks, Power BI seadete leidmiseks
 ## Failid
 
 - `README.md` – see fail
-- `urbanstyle_week5_dashboard_sigrid.png` – dashboardi ekraanipilt
+- `urbanstyle_week5_dashboard_sigrid.jpg` – dashboardi ekraanipilt
 - `N05_GT_rollB_muugikanalid.sql` – kõik SQL-päringud koos tulemustega
